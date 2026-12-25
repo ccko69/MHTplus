@@ -1,0 +1,7 @@
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="#40FFFFFF"> <!-- Ripple effect color -->
+    <item><shape android:shape="oval">
+            <solid android:color="#99000000" /> <!-- Subtle semi-transparent white background -->
+            <size android:height="40dp" android:width="40dp" />
+        </shape></item>
+
+</ripple>

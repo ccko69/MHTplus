@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_height="wrap_content"
+  android:layout_width="match_parent"
+  android:background="?attr/selectableItemBackground"
+  android:orientation="vertical"
+  android:paddingBottom="8dp"
+  android:paddingTop="8dp">
+  <!-- Title -->
+  <TextView
+    android:layout_height="wrap_content"
+    android:layout_width="200dp"
+    android:gravity="start"
+    android:textSize="13sp"
+    android:textColor="#FFFFFF"
+    android:id="@+id/autoscroll_title"
+    android:text="@string/menu_autoscroll"
+    android:textStyle="bold" />
+  <!-- Controls container -->
+  <LinearLayout
+    android:layout_height="wrap_content"
+    android:layout_width="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical|start"
+    android:layout_marginTop="4dp">
+    <!-- Minus button -->
+    <ImageButton
+      android:id="@+id/btn_autoscroll_minus"
+      android:layout_width="24dp"
+      android:layout_height="24dp"
+      android:background="@drawable/circle_button_single"
+      android:contentDescription="@string/decrease_speed"
+      android:src="@drawable/ic_minus"
+      android:tint="#FFFFFF"
+      android:padding="4dp" />
+    <!-- Label showing current level -->
+    <TextView
+      android:id="@+id/autoscroll_label"
+      android:layout_width="40dp"
+      android:layout_height="wrap_content"
+      android:gravity="center"
+      android:text="0"
+      android:textSize="12sp"
+      android:textStyle="bold"
+      android:textColor="#FFFFFF" />
+    <!-- Plus button -->
+    <ImageButton
+      android:id="@+id/btn_autoscroll_plus"
+      android:layout_width="24dp"
+      android:layout_height="24dp"
+      android:background="@drawable/circle_button_single"
+      android:contentDescription="@string/increase_speed"
+      android:src="@drawable/ic_plus"
+      android:tint="#FFFFFF"
+      android:padding="4dp" />
+  </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,41 @@
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto">
+  <item
+    android:id="@+id/action_select_all"
+    android:icon="@android:drawable/ic_menu_agenda"
+    android:title="Select all"
+    app:showAsAction="never" />
+  <item
+    android:id="@+id/menu_new_folder"
+    android:title="New Folder"
+    android:icon="@android:drawable/ic_menu_gallery" />
+  <item
+    android:id="@+id/action_sort"
+    android:icon="@android:drawable/ic_menu_sort_by_size"
+    android:title="Sort By:">
+    <menu>
+      <!-- Define the group here within the SUBMENU -->
+      <group
+        android:id="@+id/group_sort"
+        android:checkableBehavior="single">
+        <item
+          android:id="@+id/sort_name_asc"
+          android:checked="true"
+          android:title="Name (A-Z)" />
+        <item
+          android:id="@+id/sort_name_desc"
+          android:title="Name (Z-A)" />
+        <item
+          android:id="@+id/sort_date_new"
+          android:title="Time (newest)" />
+        <item
+          android:id="@+id/sort_date_old"
+          android:title="Time (oldest)" />
+      </group>
+    </menu>
+  </item>
+  <item
+    android:id="@+id/menu_refresh_picker"
+    android:title="Refresh" />
+</menu>

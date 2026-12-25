@@ -1,0 +1,51 @@
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android"
+  xmlns:app="http://schemas.android.com/apk/res-auto">
+  <item android:title="Files">
+    <menu>
+      <item
+        android:id="@+id/nav_library"
+        android:title="@string/menu_library"
+        android:icon="@drawable/ic_menu_list" />
+      <item
+        android:id="@+id/nav_open"
+        android:title="@string/menu_open"
+        android:iconTint="?attr/colorControlNormal"
+        android:icon="@drawable/ic_plus" />
+      <item
+        android:id="@+id/nav_save"
+        android:title="@string/menu_save"
+        android:iconTint="?attr/colorControlNormal"
+        android:icon="@drawable/ic_save" />
+    </menu>
+  </item>
+  <item android:title="Tools">
+    <menu>
+      <item
+        android:id="@+id/nav_translate_image"
+        android:iconTint="?attr/colorControlNormal"
+        android:icon="@drawable/ic_dashboard"
+        android:title="Translate (OCR Mode)" />
+      <item
+        android:id="@+id/nav_autoscroll"
+        android:checkable="false"
+        app:actionLayout="@layout/nav_autoscroll_layout"
+        android:icon="@drawable/ic_play" />
+      <item
+        android:id="@+id/nav_orientation"
+        android:icon="@drawable/ic_orientation"
+        android:title="@string/menu_orientation" />
+      <item
+        android:id="@+id/nav_fullscreen"
+        android:checkable="true"
+        android:checked="true"
+        android:icon="@drawable/ic_aspect_ratio"
+        android:iconTint="?attr/colorControlNormal"
+        android:title="@string/menu_fullscreen" />
+    </menu>
+  </item>
+  <item
+    android:id="@+id/nav_more"
+    android:icon="@drawable/ic_info"
+    android:title="@string/menu_more" />
+</menu>

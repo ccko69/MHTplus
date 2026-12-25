@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style
+        name="Theme.MyApplication"
+        parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#900020</item>
+        <item name="colorPrimaryVariant">#000000</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#600010</item>
+        <item name="colorSecondaryVariant">#600010</item>
+        <item name="colorOnSecondary">#000000</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="android:colorBackground">#E0E0E0</item>
+        <item name="colorSurface">#121212</item>
+        <item name="colorError">#CF6679</item>
+        <item name="colorOnBackground">#E0E0E0</item>
+        <item name="colorOnSurface">#E0E0E0</item>
+        <item name="colorControlNormal">#900020</item>
+        <item name="android:textColor">#900020</item>
+        <!-- Status bar -->
+        <item
+            name="android:statusBarColor"
+            tools:targetApi="l">#000000</item>
+        <item
+            name="android:navigationBarColor"
+            tools:targetApi="l">#000000</item>
+    </style>
+</resources>
